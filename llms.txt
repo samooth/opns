@@ -1,0 +1,26 @@
+# OPNS skills & docs
+
+> Knowledge base about OPNS — proof-of-work domains on Bitcoin SV built as 1Sat Ordinals.
+
+## Skills
+
+- [opns-core](skills/opns-core/SKILL.md): mine, verify lineage, resolve names, Paymail binding.
+- [opns-market](skills/opns-market/SKILL.md): sell and bid for OPNS names (Ordinal Lock, PSBT, @1sat/actions).
+
+## Documentation
+
+- [Overview](docs/01-overview.md): what OPNS is and how the pieces fit together.
+- [Protocol](docs/02-protocol.md): constants, mine tree, state variables, mint script.
+- [Mining](docs/03-mining.md): proof of work, example `ab`, races, templates.
+- [Validation & resolution](docs/04-validation-resolution.md): lineage, uniqueness, APIs, OrdFS.
+- [Market](docs/05-market.md): Ordinal Lock, PSBT listing/bidding, wallet actions.
+- [Metadata](docs/06-metadata.md): MAP, `ord` schema, identity binding.
+- [Sources](docs/07-sources.md): upstream links and reference implementations.
+
+## Quick constants
+
+- Genesis: `58b7558ea379f24266c7e2f5fe321992ad9a724fd7a87423ba412677179ccb25_0`
+- Difficulty: 22 bits
+- Charset: `a-z`, `0-9`, `-`
+- Content type: `application/op-ns`
+- Protocol marker: `1opNSUJVbBc2Vf8LFNSoywGGK4jMcGVrC`
